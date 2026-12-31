@@ -22,6 +22,8 @@
 
 ## Task 3: Cloud computer
 - My own computer: processors =
+- 12
+- 
 - Cloud computer: system = , processors = , memory =
 - Same public IP address or different?
 - What happened to the website after Ctrl + C, and why?
