@@ -2,14 +2,18 @@
 
 ## Task 1: SaaS (Google Sheets)
 - What did you install?
-- 
+- Nothing.
 - What did you look after yourself?
+- Only the data text I typed into the spreadsheet.
 - What did Google look after?
+- The app, updates, servers, and saving.
 
 ## Task 2: PaaS (GitHub Pages)
-- My live website:
+- My live website: 
 - What did you give GitHub?
+- only the code (index.html).
 - What did GitHub look after?
+- The server ,web address, HTTPS, and publishing.
 
 ## Task 3: Cloud computer
 - My own computer: processors =
@@ -21,7 +25,7 @@
 ## Task 4: 10 services
 | # | Service | IaaS, PaaS or SaaS | Public, private or hybrid | Why |
 |---|---|---|---|---|
-| 1 | Gmail | | | |
+| 1 | Gmail |SaaS |Public |You get a finished email app to use directly Google manages the software and anyone can sign up. |
 | 2 | Canva | | | |
 | 3 | Google Drive | | | |
 | 4 | GitHub Pages | | | |
