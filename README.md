@@ -34,9 +34,9 @@
 | 2 | Canva |SaaS |Public |You get a finished design tool in your browser . Canva manages the app and servers and anyone can sign up. |
 | 3 | Google Drive |SaaS |Public |You get finished file-storage app. Google manages everything behind the scenes and anyone can sign up.  |
 | 4 | GitHub Pages |PaaS |Public |You upload your website code and GitHub manages the web server, HTTPS and hosting for anyone on the internet. |
-| 5 | Google App Engine | | | |
-| 6 | Amazon EC2 | | | |
-| 7 | Amazon S3 | | | |
+| 5 | Google App Engine |PaaS |Public |Developers upload their app code, and Google manages the runtime and servers open to anyone who signs up. |
+| 6 | Amazon EC2 |IaaS |Public |You rent a virtual computer and manage the OS and software yourself, while AWS manages the physical hardware open to the public. |
+| 7 | Amazon S3 |IaaS |Public |You rent raw cloud storage infrastructure and manage your own files while AWS maintains the physical servers open to the public. |
 | 8 | DigiLocker | | | |
 | 9 | College ERP on the college's own cloud | | | |
 | 10 | Hospital: records on own cloud, booking site on AWS | | | |
