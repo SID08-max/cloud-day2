@@ -2,7 +2,7 @@
 
 ## Task 1: SaaS (Google Sheets)
 - What did you install?
--   Nothing.
+-   Nothing. 
 -   
 - What did you look after yourself?
 -   Only the data text I typed into the spreadsheet.
