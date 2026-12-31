@@ -30,7 +30,7 @@
 ## Task 4: 10 services
 | # | Service | IaaS, PaaS or SaaS | Public, private or hybrid | Why |
 |---|---|---|---|---|
-| 1 | Gmail |SaaS |Public |You get a finished email app to use directly Google manages the software and anyone can sign up. |
+| 1 | Gmail |SaaS |Public |You get a finished email app to use directly Google manages the software and servers and anyone can sign up. |
 | 2 | Canva |SaaS |Public |You get a finished design tool in your browser . Canva manages the app and servers and anyone can sign up. |
 | 3 | Google Drive |SaaS |Public |You get finished file-storage app. Google manages everything behind the scenes and anyone can sign up.  |
 | 4 | GitHub Pages |PaaS |Public |You upload your website code and GitHub manages the web server, HTTPS and hosting for anyone on the internet. |
