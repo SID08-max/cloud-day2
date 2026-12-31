@@ -1,1 +1,32 @@
-# cloud-day2
+# Cloud Computing OJT: Day 2 tasks
+
+## Task 1: SaaS (Google Sheets)
+- What did you install?
+- What did you look after yourself?
+- What did Google look after?
+
+## Task 2: PaaS (GitHub Pages)
+- My live website:
+- What did you give GitHub?
+- What did GitHub look after?
+
+## Task 3: Cloud computer
+- My own computer: processors =
+- Cloud computer: system = , processors = , memory =
+- Same public IP address or different?
+- What happened to the website after Ctrl + C, and why?
+- Codespace deleted: yes / no
+
+## Task 4: 10 services
+| # | Service | IaaS, PaaS or SaaS | Public, private or hybrid | Why |
+|---|---|---|---|---|
+| 1 | Gmail | | | |
+| 2 | Canva | | | |
+| 3 | Google Drive | | | |
+| 4 | GitHub Pages | | | |
+| 5 | Google App Engine | | | |
+| 6 | Amazon EC2 | | | |
+| 7 | Amazon S3 | | | |
+| 8 | DigiLocker | | | |
+| 9 | College ERP on the college's own cloud | | | |
+| 10 | Hospital: records on own cloud, booking site on AWS | | | |
