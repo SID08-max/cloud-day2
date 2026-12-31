@@ -31,8 +31,8 @@
 | # | Service | IaaS, PaaS or SaaS | Public, private or hybrid | Why |
 |---|---|---|---|---|
 | 1 | Gmail |SaaS |Public |You get a finished email app to use directly Google manages the software and anyone can sign up. |
-| 2 | Canva | | | |
-| 3 | Google Drive | | | |
+| 2 | Canva |SaaS |Public |You get a finished design tool in your browser . Canva manages the app and servers and anyone can sign up. |
+| 3 | Google Drive |SaaS |Public |You get finished file-storage app. Google manages everything behind the scenes and anyone can sign up.  |
 | 4 | GitHub Pages | | | |
 | 5 | Google App Engine | | | |
 | 6 | Amazon EC2 | | | |
