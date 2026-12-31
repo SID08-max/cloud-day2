@@ -37,6 +37,6 @@
 | 5 | Google App Engine |PaaS |Public |Developers upload their app code, and Google manages the runtime and servers open to anyone who signs up. |
 | 6 | Amazon EC2 |IaaS |Public |You rent a virtual computer and manage the OS and software yourself, while AWS manages the physical hardware open to the public. |
 | 7 | Amazon S3 |IaaS |Public |You rent raw cloud storage infrastructure and manage your own files while AWS maintains the physical servers open to the public. |
-| 8 | DigiLocker | | | |
-| 9 | College ERP on the college's own cloud | | | |
-| 10 | Hospital: records on own cloud, booking site on AWS | | | |
+| 8 | DigiLocker |SaaS |Public |Citizens use a finished document-storage app managed by the provider on a government cloud.  |
+| 9 | College ERP on the college's own cloud |SaaS |Private |Staff and students use a finished fees-and-marks app hosted on cloud infrastructure owned and used only by one college. |
+| 10 | Hospital: records on own cloud, booking site on AWS |SaaS |Hybrid |Users access a finished patient and booking app that combines a privet hospital cloud with a public AWS website. |
