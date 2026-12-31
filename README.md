@@ -2,18 +2,23 @@
 
 ## Task 1: SaaS (Google Sheets)
 - What did you install?
-- Nothing.
+-   Nothing.
+-   
 - What did you look after yourself?
-- Only the data text I typed into the spreadsheet.
+-   Only the data text I typed into the spreadsheet.
+-
 - What did Google look after?
 - The app, updates, servers, and saving.
 
 ## Task 2: PaaS (GitHub Pages)
-- My live website: 
+- My live website:
+-   https://sid08-max.github.io/cloud-day2/ 
+-
 - What did you give GitHub?
-- only the code (index.html).
+-   only the code (index.html).
+-
 - What did GitHub look after?
-- The server ,web address, HTTPS, and publishing.
+-   The server ,web address, HTTPS, and publishing.
 
 ## Task 3: Cloud computer
 - My own computer: processors =
